@@ -1,0 +1,2 @@
+# IPTVChecker
+IPTV channels tester.
